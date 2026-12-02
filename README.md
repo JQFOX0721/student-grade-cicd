@@ -1,2 +1,2 @@
 # student-grade-cicd
-Pipeline Status: Active CI/CD with 80% Coverage Gate.
+Pipeline Status: Active CI/CD with 80% Coverage Gate!
